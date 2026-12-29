@@ -1,8 +1,8 @@
-# FoodSaver AI (CulinaIQ)
+# CulinaIQ
 
 **AI-Powered Restaurant Food Demand Forecasting & Waste Management System**
 
-FoodSaver AI is a full-stack SaaS and Machine Learning application that helps restaurant owners, managers, and cloud kitchen operators forecast daily dish demand, plan ingredient purchases, and track food waste and financial loss.
+CulinaIQ is a full-stack SaaS and Machine Learning application that helps restaurant owners, managers, and cloud kitchen operators forecast daily dish demand, plan ingredient purchases, and track food waste and financial loss.
 
 ---
 
@@ -16,7 +16,7 @@ Restaurants and cloud kitchens frequently over-prepare food due to uncertain dai
 
 ## 2. Solution
 
-FoodSaver AI combines historical sales tracking, recipe-level ingredient mapping, and a **Scikit-learn Random Forest Regressor** to:
+CulinaIQ combines historical sales tracking, recipe-level ingredient mapping, and a **Scikit-learn Random Forest Regressor** to:
 1. Predict tomorrow's demand (in portions) for each active dish per restaurant.
 2. Convert predicted dish demand into exact ingredient requirements using recipes and compare against current stock.
 3. Automatically deduct ingredient stock when daily dish sales are recorded or imported via POS CSV.

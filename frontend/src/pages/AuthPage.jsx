@@ -21,7 +21,7 @@ export default function AuthPage() {
     try {
       if (mode === 'login') {
         await login(email, password)
-        showToast('Welcome back to FoodSaver AI!')
+        showToast('Welcome back to CulinaIQ!')
       } else {
         await register(fullName, email, password)
         showToast('Account created! Add your first restaurant to get started.')
@@ -48,7 +48,7 @@ export default function AuthPage() {
             <Leaf className="h-5 w-5" />
           </div>
           <div>
-            <h1 className="text-lg font-semibold text-slate-900">FoodSaver AI</h1>
+            <h1 className="text-lg font-semibold text-slate-900">CulinaIQ</h1>
             <p className="text-xs text-slate-500">Restaurant Demand Forecasting & Waste Ops</p>
           </div>
         </div>

@@ -42,7 +42,7 @@ export default function Layout() {
           <Leaf className="h-4 w-4" />
         </div>
         <div>
-          <div className="text-sm font-semibold text-slate-900 leading-tight">FoodSaver AI</div>
+          <div className="text-sm font-semibold text-slate-900 leading-tight">CulinaIQ</div>
           <div className="text-[11px] text-slate-500">Demand & Waste Ops</div>
         </div>
       </div>

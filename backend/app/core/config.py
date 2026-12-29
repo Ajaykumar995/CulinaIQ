@@ -14,7 +14,7 @@ load_dotenv(ENV_FILE)
 
 
 class Settings(BaseSettings):
-    APP_NAME: str = "FoodSaver AI"
+    APP_NAME: str = "CulinaIQ"
     APP_ENV: str = "development"
     DEBUG: bool = True
 
