@@ -1,8 +1,10 @@
-# FoodSaver AI (CulinaIQ)
+# CulinaIQ (Culinary Intelligence Quotient)
+- Culina – Derived from culinary, representing cooking, food preparation, restaurants and kitchen operations.
+- IQ – Represents intelligence and smart decision-making powered by Artificial Intelligence and Machine Learning.
 
 **AI-Powered Restaurant Food Demand Forecasting & Waste Management System**
 
-FoodSaver AI is a full-stack SaaS and Machine Learning application that helps restaurant owners, managers, and cloud kitchen operators forecast daily dish demand, plan ingredient purchases, and track food waste and financial loss.
+CulinaIQ is a full-stack SaaS and Machine Learning application that helps restaurant owners, managers, and cloud kitchen operators forecast daily dish demand, plan ingredient purchases, and track food waste and financial loss.
 
 ---
 
