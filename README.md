@@ -1,4 +1,6 @@
 # CulinaIQ
+- Culina – Derived from culinary, representing cooking, food preparation, restaurants and kitchen operations.
+- IQ – Represents intelligence and smart decision-making powered by Artificial Intelligence and Machine Learning.
 
 **AI-Powered Restaurant Food Demand Forecasting & Waste Management System**
 
