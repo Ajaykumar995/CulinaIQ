@@ -1,0 +1,10 @@
+date,dish,quantity,notes
+2026-12-22,Chicken Biryani,42,SAMPLE DEMO DATA - Weekday POS export
+2026-12-22,Paneer Tikka Wrap,28,SAMPLE DEMO DATA - Weekday POS export
+2026-12-22,Mango Lassi,31,SAMPLE DEMO DATA - Weekday POS export
+2026-12-23,Chicken Biryani,45,SAMPLE DEMO DATA - Weekday POS export
+2026-12-23,Paneer Tikka Wrap,30,SAMPLE DEMO DATA - Weekday POS export
+2026-12-23,Mango Lassi,29,SAMPLE DEMO DATA - Weekday POS export
+2026-12-24,Chicken Biryani,58,SAMPLE DEMO DATA - Weekend/Holiday POS export
+2026-12-24,Paneer Tikka Wrap,37,SAMPLE DEMO DATA - Weekend/Holiday POS export
+2026-12-24,Mango Lassi,41,SAMPLE DEMO DATA - Weekend/Holiday POS export
