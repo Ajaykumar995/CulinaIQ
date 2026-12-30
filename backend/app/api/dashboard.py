@@ -61,7 +61,14 @@ def get_dashboard_summary(
         latest_sales_portions = int(agg_sales[0])
         latest_sales_revenue = round(float(agg_sales[1]), 2)
 
-    forecast = generate_restaurant_forecast(db, restaurant_id, tomorrow)
+    try:
+        forecast = generate_restaurant_forecast(db, restaurant_id, tomorrow)
+    except FileNotFoundError:
+        forecast = {
+            "total_predicted_portions": 0.0,
+            "total_recommended_prep": 0,
+            "smart_recommendations": [],
+        }
     tomorrow_predicted = forecast["total_predicted_portions"]
     tomorrow_prep = forecast["total_recommended_prep"]
 
